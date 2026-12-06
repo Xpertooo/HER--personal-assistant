@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "HER.",
+    "slug": "her-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "herapp",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#FFF9F2",
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF9F2"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.her.wellness",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "HER. uses your photo library so you can save shared memories in the Love section.",
+        "NSCameraUsageDescription": "HER. uses the camera so you can capture moments for your Love memories.",
+        "NSFaceIDUsageDescription": "HER. uses Face ID to keep your private journal secure.",
+        "NSHealthShareUsageDescription": "HER. optionally reads steps, sleep, and activity summaries from Apple Health with your explicit consent.",
+        "NSHealthUpdateUsageDescription": "HER. optionally writes wellness activity summaries to Apple Health with your explicit consent."
+      }
+    },
+    "android": {
+      "package": "com.her.wellness",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#FDF6F8"
+      },
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.VIBRATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-local-authentication",
+      "expo-splash-screen",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

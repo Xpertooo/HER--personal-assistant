@@ -1,0 +1,8 @@
+{
+  "name": "HER.",
+  "description": "Your gentle daily companion for cycle tracking, hydration, mood, sleep, wellness routines, daily planning, and partner love notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
